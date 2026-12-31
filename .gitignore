@@ -1,0 +1,19 @@
+# build output
+app/out/
+dist/*.exe
+*.zip
+__pycache__/
+*.pyc
+
+# never commit the game, a patched game, or anything made from it
+extracted/
+gamepatch/work/
+gamepatch/preview/
+gamepatch/out/*
+!gamepatch/out/*.mkddpatch
+*.iso
+*.gcm
+*.rvz
+*.ciso
+*.dol
+*.arc
