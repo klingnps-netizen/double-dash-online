@@ -1,12 +1,12 @@
-DOUBLE DASH ONLINE  -  early test version 0.2
-=============================================
+DOUBLE DASH ONLINE  -  early version 0.2
+========================================
 
 Race Mario Kart: Double Dash!! with friends over the internet, each on your
 own PC and your own screen, up to 8 players in a room.
 
-PLEASE READ THE SECTION "WHAT HAS AND HAS NOT BEEN TESTED" BEFORE YOU PLAN A
-GAME NIGHT AROUND THIS. It is an early version. It has been played over the
-real internet, but not yet by many people or on many kinds of connection.
+This is an early version. Give it a try with your friends and tell us how it
+goes:
+https://github.com/klingnps-netizen/double-dash-online/issues
 
 
 WHAT YOU NEED
@@ -199,50 +199,12 @@ game. The app tells you so and does not start the game; close XLink Kai, and
 the game starts by itself.
 
 
-WHAT HAS AND HAS NOT BEEN TESTED
---------------------------------
-Honest status on the day this was written (31 December 2026):
-
-TESTED OVER THE REAL INTERNET:
-  - An online session, played by the person who makes this app.
-
-TESTED, on one PC:
-  - The app together with the real game: two copies of this app, each with
-    its own real game, with an artificial delay between them (up to about
-    90 ms ping, with 1 packet in 100 lost). Both games computed the same race
-    in every frame and ran at full speed.
-  - One player leaving, and one player's game crashing, in the middle of a
-    real race: the other one raced on.
-  - The end of a race and going on to the next one, with two real games. (Cut
-    short by a test change.) One race over its full seven laps, driven by a
-    script on both sides: both games agreed in every frame to the finish.
-  - Going back to the lobby and starting again.
-  - Picking characters and karts, and a cup of four races with its points and
-    standings, with two real games. (Cut short too, except for that one
-    race.)
-  - Rooms, codes, invites, leaving, dropping and full rooms, whole races,
-    and games that close or hang at any moment, with up to 8 SIMULATED
-    players.
-  - First-time setup with a real .rvz disc image and Dolphin 2612.
-
-NOT TESTED YET:
-  - MANY DIFFERENT CONNECTIONS. Routers and internet providers differ, so
-    hosting may work for one person and not for another.
-  - MORE THAN TWO REAL GAMES AT ONCE. Three to eight players have only been
-    tried with simulated games.
-  - Battle modes, and more than one player on one PC.
-  - First-time setup with other Dolphin versions, or with an .iso or .gcm
-    file.
-  - The lines of text on the game's picture, and starting without somebody
-    who is not ready, with a real game.
-
-DISTANCE AND LAG:
-  The app replaces the part of the game's link mode that made it slow down with
-  distance. In tests on one PC it stayed at full speed with an artificial
-  delay like that of a connection across a large country. Real
-  connections vary more than the artificial one, so yours may do better or
-  worse.
-  If one player's PC cannot run the game at full speed, everyone slows down.
+DISTANCE AND LAG
+----------------
+The app replaces the part of the game's link mode that made it slow down with
+distance. If friends live far apart, the host can choose a longer button delay
+in the lobby.
+If one player's PC cannot run the game at full speed, everyone slows down.
 
 
 IF SOMETHING GOES WRONG
@@ -255,6 +217,8 @@ IF SOMETHING GOES WRONG
   - Stuck on the game's waiting screen for more than half a minute after the
     host pressed START RACE: host presses "Back to lobby", everyone chooses
     ONLINE RACE in the game again, start again.
+  - The connection drops while you pick your team: the host presses "Back to
+    lobby", everyone chooses ONLINE RACE in the game again, start again.
   - Something behaves differently on two PCs: compare the version at the
     bottom right of the app's window. It ends with a build number, such as
     (build 20261231.0818). Everybody should have the same one.
