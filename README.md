@@ -4,7 +4,7 @@ Race **Mario Kart: Double Dash!!** with friends over the internet. Everyone play
 
 **[Download for Windows](../../releases/latest)** (get `DoubleDashOnline.zip`)
 
-> **Early version.** So far it has only been tested on one PC, with two real games and simulated distance between them. Races over the real internet and races with more than two real games still need testing. If you try either, please [tell us how it went](../../issues).
+> **Early version.** It has been played over the real internet, but not yet by many people or on many kinds of connection. Races with more than two real games still need testing. However it goes for you, please [tell us](../../issues).
 
 ![The lobby: a room code, the players and how good each connection is](docs/images/lobby_host_two_ready.png)
 
@@ -49,12 +49,12 @@ Everyone in a room needs the same version of this app. The full guide, with cups
 
 | | Status |
 |---|---|
+| Online play over the real internet | Works in the first session; more reports welcome |
 | Two real games on one PC, simulated ping up to about 90 ms and 1% packet loss | Works; both games matched in every compared frame |
 | Full 7-lap race driven by a script, to a real finish | Works |
 | Four-race cup with points and final results | Works (races shortened for the test) |
 | A player's game crashing in mid-race | The other player races on |
 | Rooms and races with up to 8 players | Simulated players only |
-| Real internet, real routers | **Not tested yet** |
 | More than two real games | **Not tested yet** |
 | Battle modes | **Not tested yet** |
 

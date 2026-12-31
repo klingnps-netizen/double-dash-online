@@ -5,8 +5,8 @@ Race Mario Kart: Double Dash!! with friends over the internet, each on your
 own PC and your own screen, up to 8 players in a room.
 
 PLEASE READ THE SECTION "WHAT HAS AND HAS NOT BEEN TESTED" BEFORE YOU PLAN A
-GAME NIGHT AROUND THIS. It is an early version and it has not yet been played
-by real people over the real internet.
+GAME NIGHT AROUND THIS. It is an early version. It has been played over the
+real internet, but not yet by many people or on many kinds of connection.
 
 
 WHAT YOU NEED
@@ -203,6 +203,9 @@ WHAT HAS AND HAS NOT BEEN TESTED
 --------------------------------
 Honest status on the day this was written (31 December 2026):
 
+TESTED OVER THE REAL INTERNET:
+  - An online session, played by the person who makes this app.
+
 TESTED, on one PC:
   - The app together with the real game: two copies of this app, each with
     its own real game, with an artificial delay between them (up to about
@@ -223,25 +226,22 @@ TESTED, on one PC:
   - First-time setup with a real .rvz disc image and Dolphin 2612.
 
 NOT TESTED YET:
-  - NO GAME HAS BEEN PLAYED OVER THE REAL INTERNET. Hosting through real
-    routers, the Windows firewall question and the Connection Test against
-    real networks have not been tried either.
+  - MANY DIFFERENT CONNECTIONS. Routers and internet providers differ, so
+    hosting may work for one person and not for another.
   - MORE THAN TWO REAL GAMES AT ONCE. Three to eight players have only been
     tried with simulated games.
-  - A full race driven by people, battle modes, and more than one player on
-    one PC.
-  - First-time setup on any PC other than the one it was built on, with any
-    other Dolphin version, or with an .iso or .gcm file.
-  - A real controller in the hand, sound, full screen, and switching between
-    the game and the app with Alt+Tab and Alt+Enter.
+  - Battle modes, and more than one player on one PC.
+  - First-time setup with other Dolphin versions, or with an .iso or .gcm
+    file.
   - The lines of text on the game's picture, and starting without somebody
     who is not ready, with a real game.
 
 DISTANCE AND LAG:
   The app replaces the part of the game's link mode that made it slow down with
   distance. In tests on one PC it stayed at full speed with an artificial
-  delay like that of a connection across a large country. Whether real
-  internet connections behave as well as the artificial one is not known yet.
+  delay like that of a connection across a large country. Real
+  connections vary more than the artificial one, so yours may do better or
+  worse.
   If one player's PC cannot run the game at full speed, everyone slows down.
 
 

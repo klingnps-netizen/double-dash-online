@@ -65,7 +65,7 @@ namespace Ddo.Ui
         public const string How2 = "The game starts by itself. In its menu, choose ONLINE RACE.";
         public const string How3 = "When everyone is in, the host starts the race.";
         public const string HonestTitle = "GOOD TO KNOW";
-        public const string Honest1 = "This is an early version. It has been tested on one PC with simulated distance, not yet between many real homes.";
+        public const string Honest1 = "This is an early version. It has been played over the internet, but not yet by many people or on many kinds of connection.";
         public const string Honest2 = "If friends live far apart, the host can choose a longer button delay in the lobby. The dots beside the names show if it fits.";
         public const string Honest3 = "Rooms are made in this window for now, not inside the game's own menus.";
 
